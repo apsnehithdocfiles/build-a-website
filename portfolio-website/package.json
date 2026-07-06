@@ -1,0 +1,11 @@
+{
+  "name": "simple-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx serve . -s -l 5000"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

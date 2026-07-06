@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Cursor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="random-texts" aria-hidden="true"></div>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode">Light</button>
+  <div class="cursor" aria-hidden="true">
+    <span class="cursor-text">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</span>
+  </div>
+  <div class="trail" aria-hidden="true"></div>
+  <main class="page">
+    <h1>Interactive Cursor</h1>
+    <p>Move your mouse and click anywhere to change the circle stroke color.</p>
+    <p>Try clicking repeatedly to see different stroke colors.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

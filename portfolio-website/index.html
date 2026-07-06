@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Simple Portfolio — ap</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">ap</a>
+        <nav class="nav">
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <img class="avatar" src="avatar.svg" alt="Avatar" />
+          <div>
+            <h1>Hi, I'm ap</h1>
+            <p class="lead">I build delightful web experiences — designer & developer.</p>
+            <p>
+              <a class="btn" href="#projects">See my work</a>
+              <a class="btn ghost" href="#contact">Get in touch</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="container projects">
+        <h2>Selected Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Project A</h3>
+            <p>Short description of a project. Tech used: HTML, CSS, JS.</p>
+            <p><a class="link" href="#">View project →</a></p>
+          </article>
+          <article class="card">
+            <h3>Project B</h3>
+            <p>Short description. Focus on interaction and performance.</p>
+            <p><a class="link" href="#">View project →</a></p>
+          </article>
+          <article class="card">
+            <h3>Project C</h3>
+            <p>Short description. Responsive design and accessibility-first.</p>
+            <p><a class="link" href="#">View project →</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="container about">
+        <h2>About</h2>
+        <p>I’m a frontend developer who loves crafting UI and micro-interactions. I focus on clean code, accessibility, and delightful experiences.</p>
+      </section>
+
+      <section id="contact" class="container contact">
+        <h2>Contact</h2>
+        <form id="contactForm">
+          <label>
+            Your email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Your Name — built with andi</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
